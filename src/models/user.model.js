@@ -25,5 +25,5 @@ const userScheme=new Schema({
     }
 })
 
-const usermodel = model("User",userScheme)
+const usermodel = model("user",userScheme)
 module.exports = usermodel;
