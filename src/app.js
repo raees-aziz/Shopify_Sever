@@ -9,7 +9,7 @@ app.use(cookieParser())
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json())
 app.use('/api/auth',authRouter)
-app.use('/api/auth',musicRouter)
+app.use('/api/music',musicRouter)
 
 
 module.exports=app
