@@ -1,6 +1,6 @@
+require('dotenv').config()
 const app = require('./src/app.js')
 const DBConnected=require('./src/database/db.js')
-require('dotenv').config()
 
 DBConnected()
 
